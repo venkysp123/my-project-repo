@@ -1,2 +1,6 @@
 Queue FWS.DMKR.ARS.QUOTEP.IDS.RES on queue manager MAPLEPROD on host faavlp000110 [FWS_MQ_PROD] has too many messages.
-Depth is above baseline of 0 messages.
+This message contains information that may be privileged or confidential and is the property of the Capgemini Group.
+It is intended only for the person to whom it is addressed. If you are not the intended recipient, 
+you are not authorized to read, print, retain, copy, disseminate, distribute, or use this message or any part thereof. 
+If you receive this message in error, please notify the sender immediately and delete all copies of this message.
+
